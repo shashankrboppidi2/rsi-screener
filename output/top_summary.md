@@ -1,40 +1,40 @@
-Ranked 572 candidates from 3683 symbols (trend weight 0.50, RSI<= decile 3)
+Ranked 613 candidates from 3696 symbols (trend weight 0.50, RSI<= decile 3)
 
 | Sector | Ticker | Company | RSI | 52wHi | vs 200d | vs 4y | Score |
 |---|---|---|---|---|---|---|---|
-| Basic Materials | NYSE:HBM | Hudbay Minerals Inc. Ordinar | 41.7 | -42% | -24% | 60% | 84 |
-| Basic Materials | NASDAQ:NWPX | NWPX Infrastructure, Inc. | 43.3 | -41% | -15% | 67% | 82 |
-| Basic Materials | NYSE:SCCO | Southern Copper Corporation | 38.6 | -32% | -19% | 40% | 81 |
-| Communication Services | NYSE:IMAX | Imax Corporation | 41.5 | -16% | 7% | 79% | 87 |
-| Communication Services | NASDAQ:GOOG * | Alphabet Inc. - Class C Capi | 37.4 | -32% | -18% | 36% | 80 |
-| Communication Services | NASDAQ:GOOGL * | Alphabet Inc. | 38.3 | -32% | -18% | 37% | 80 |
-| Consumer Cyclical | NYSE:WSM * | Williams-Sonoma, Inc. Common | 33.8 | -21% | -2% | 47% | 87 |
-| Consumer Cyclical | NASDAQ:HAS | Hasbro, Inc. | 40.8 | -12% | 17% | 67% | 86 |
-| Consumer Cyclical | NASDAQ:EBAY | eBay Inc. | 41.4 | -9% | 7% | 68% | 86 |
-| Consumer Defensive | NASDAQ:CHEF * | The Chefs' Warehouse, Inc. | 42.4 | -13% | 12% | 92% | 87 |
-| Consumer Defensive | NASDAQ:MAMA | Mama's Creations, Inc. | 32.9 | -46% | -27% | 38% | 84 |
-| Consumer Defensive | NASDAQ:LAUR | Laureate Education, Inc. | 43.0 | -17% | -5% | 59% | 81 |
-| Energy | NYSE:VLO * | Valero Energy Corporation | 34.8 | -28% | 10% | 99% | 95 |
-| Energy | NYSE:MPC * | Marathon Petroleum Corporati | 36.2 | -26% | 17% | 100% | 94 |
-| Energy | NYSE:DINO * | HF Sinclair Corporation | 27.5 | -32% | 6% | 69% | 94 |
-| Financial Services | NYSE:HRTG | Heritage Insurance Holdings, | 29.7 | -17% | 7% | 104% | 97 |
-| Financial Services | NYSE:CM | Canadian Imperial Bank of Co | 32.5 | -15% | -5% | 62% | 92 |
-| Financial Services | NASDAQ:PBAM | Private Bancorp of America,  | 34.2 | -12% | 2% | 60% | 91 |
-| Healthcare | NASDAQ:HALO | Halozyme Therapeutics, Inc. | 29.2 | -28% | 10% | 64% | 93 |
-| Healthcare | AMEX:NHC | National HealthCare Corporat | 35.7 | -22% | -3% | 72% | 92 |
-| Healthcare | NASDAQ:NTRA | Natera, Inc. | 39.7 | -30% | 11% | 111% | 91 |
-| Industrials | NYSE:MATX | Matson, Inc. | 26.1 | -22% | -5% | 52% | 90 |
-| Industrials | NYSE:BE * | Bloom Energy Corporation | 41.9 | -53% | -27% | 138% | 89 |
-| Industrials | NYSE:GNK | Genco Shipping & Trading Lim | 39.5 | -14% | -0% | 50% | 84 |
-| Real Estate | NASDAQ:ILPT | Industrial Logistics Propert | 36.5 | -36% | -20% | 30% | 78 |
-| Real Estate | NYSE:IRM * | Iron Mountain Incorporated ( | 39.9 | -21% | -10% | 24% | 71 |
-| Real Estate | NYSE:CDP | COPT Defense Properties Comm | 39.6 | -16% | -4% | 22% | 71 |
-| Technology | NASDAQ:DAVE | Dave Inc. | 38.5 | -44% | -17% | 107% | 93 |
-| Technology | NASDAQ:LITE * | Lumentum Holdings Inc. | 39.3 | -55% | -37% | 120% | 92 |
-| Technology | NASDAQ:MU * | Micron Technology, Inc. | 40.3 | -47% | -17% | 167% | 92 |
-| Utilities | NASDAQ:CEG * | Constellation Energy Corpora | 40.5 | -37% | -14% | 12% | 64 |
-| Utilities | NYSE:VST | Vistra Corp. | 42.6 | -32% | -18% | 16% | 63 |
-| Utilities | NASDAQ:CWCO | Consolidated Water Co. Ltd. | 38.4 | -34% | -17% | -6% | 58 |
+| Basic Materials | NASDAQ:CLMT | Calumet, Inc | 39.7 | -45% | -19% | 50% | 81 |
+| Basic Materials | NASDAQ:ALM | Almonty Industries Inc. | 41.7 | -69% | -52% | 42% | 76 |
+| Basic Materials | NYSE:REX | REX American Resources Corpo | 35.6 | -33% | -20% | 30% | 76 |
+| Communication Services | NYSE:WLY * | John Wiley & Sons, Inc. | 40.8 | -15% | 4% | 24% | 69 |
+| Communication Services | NASDAQ:OPRA | Opera Limited | 32.8 | -36% | -23% | -6% | 60 |
+| Communication Services | NYSE:KT | KT Corporation | 40.7 | -32% | -14% | 7% | 60 |
+| Consumer Cyclical | NYSE:VSXY * | Victorias Secret & Co. | 35.7 | -33% | 2% | 104% | 92 |
+| Consumer Cyclical | NASDAQ:WEYS | Weyco Group, Inc. | 38.1 | -21% | 23% | 76% | 88 |
+| Consumer Cyclical | NASDAQ:EBAY * | eBay Inc. | 35.9 | -13% | 1% | 60% | 87 |
+| Consumer Defensive | NASDAQ:MAMA | Mama's Creations, Inc. | 38.4 | -45% | -25% | 41% | 79 |
+| Consumer Defensive | NASDAQ:VLGEA | Village Super Market, Inc. | 35.1 | -24% | -16% | 16% | 69 |
+| Consumer Defensive | NYSE:BUD | Anheuser-Busch Inbev SA Spon | 41.5 | -9% | 0% | 25% | 68 |
+| Energy | NYSE:DINO | HF Sinclair Corporation | 38.4 | -28% | 10% | 77% | 88 |
+| Energy | NYSE:PBF | PBF Energy Inc. | 42.3 | -32% | 9% | 61% | 81 |
+| Energy | NYSE:PBR * | Petroleo Brasileiro S.A. Pet | 32.5 | -37% | -13% | 33% | 79 |
+| Financial Services | NYSE:HRTG | Heritage Insurance Holdings, | 32.4 | -18% | 5% | 100% | 94 |
+| Financial Services | NYSE:BFH | Bread Financial Holdings, In | 27.3 | -24% | -9% | 55% | 90 |
+| Financial Services | NASDAQ:PBAM | Private Bancorp of America,  | 25.1 | -16% | -2% | 53% | 90 |
+| Healthcare | NASDAQ:TWST | Twist Bioscience Corporation | 42.2 | -46% | 13% | 140% | 87 |
+| Healthcare | NYSE:OSCR | Oscar Health, Inc. | 37.7 | -27% | 1% | 69% | 87 |
+| Healthcare | NASDAQ:NTRA * | Natera, Inc. | 42.2 | -30% | 10% | 110% | 86 |
+| Industrials | NYSE:PBI * | Pitney Bowes Inc. | 42.2 | -18% | -2% | 88% | 85 |
+| Industrials | NASDAQ:CASS * | Cass Information Systems, In | 35.1 | -12% | 2% | 23% | 73 |
+| Industrials | NYSE:DLX * | Deluxe Corporation | 33.2 | -32% | -15% | 15% | 70 |
+| Real Estate | NASDAQ:ILPT * | Industrial Logistics Propert | 38.4 | -38% | -22% | 26% | 72 |
+| Real Estate | NYSE:CDP | COPT Defense Properties Comm | 39.5 | -18% | -6% | 20% | 68 |
+| Real Estate | NYSE:IRM | Iron Mountain Incorporated ( | 42.7 | -20% | -9% | 25% | 67 |
+| Technology | NASDAQ:DAVE | Dave Inc. | 34.4 | -49% | -24% | 89% | 92 |
+| Technology | NYSE:TWLO | Twilio Inc. | 39.9 | -37% | -5% | 79% | 86 |
+| Technology | NASDAQ:BAND | Bandwidth Inc. | 43.5 | -51% | -14% | 77% | 82 |
+| Utilities | NASDAQ:CWCO | Consolidated Water Co. Ltd. | 37.7 | -34% | -17% | -7% | 56 |
+| Utilities | NYSE:OKLO | Oklo Inc. | 38.0 | -82% | -58% | -42% | 47 |
+| Utilities | NYSE:HE | Hawaiian Electric Industries | 36.9 | -54% | -36% | -52% | 46 |
 
 `*` = RSI turning up (hook confirmed)
 

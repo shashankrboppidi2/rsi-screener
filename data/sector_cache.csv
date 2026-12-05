@@ -144,6 +144,7 @@ AGPU,Axe Compute Inc.,Technology,Software - Infrastructure,United States,1138494
 AGRO,Adecoagro S.A.,Consumer Defensive,Farm Products,Luxembourg,144308466.0,yfinance
 AGRZ,Agroz Inc.,Consumer Defensive,Farm Products,Malaysia,21673485.0,yfinance
 AGX,"Argan, Inc.",Industrials,Engineering & Construction,United States,14019247.0,yfinance
+AGXI,"Ace Green Holdings, Inc.",Industrials,Electrical Equipment & Parts,United States,32585808.0,yfinance
 AGYS,"Agilysys, Inc.",Technology,Software - Application,United States,28205788.0,yfinance
 AHCO,AdaptHealth Corp.,Healthcare,Medical Devices,United States,136054152.0,yfinance
 AHMA,Ambitions Enterprise Management Co. L.L.C,Consumer Cyclical,Travel Services,United Arab Emirates,10965000.0,yfinance
@@ -460,6 +461,7 @@ AURA,"Aura Biosciences, Inc.",Healthcare,Biotechnology,United States,103436416.0
 AURE,Aurelion Inc.,Financial Services,Capital Markets,Hong Kong,21548484.0,yfinance
 AUST,Austin Gold Corp.,Basic Materials,Gold,Canada,13693001.0,yfinance
 AUUD,Auddia Inc.,Technology,Software - Application,United States,5364050.0,yfinance
+AUXX,Gold X2 Mining Inc.,Basic Materials,Gold,Canada,102150994.0,yfinance
 AVA,Avista Corporation,Utilities,Utilities - Diversified,United States,82638430.0,yfinance
 AVAH,Aveanna Healthcare Holdings Inc.,Healthcare,Medical Care Facilities,United States,217755203.0,yfinance
 AVAT,Avalanche Treasury Corporation,Financial Services,Asset Management,United States,39514805.0,yfinance
@@ -771,6 +773,7 @@ BRR,"ProCap Financial, Inc.",Financial Services,Capital Markets,United States,90
 BRSL,Brightstar Lottery PLC,Consumer Cyclical,Gambling,United Kingdom,183687948.0,yfinance
 BRSP,"BrightSpire Capital, Inc.",Real Estate,REIT - Mortgage,United States,126524180.0,yfinance
 BRT,BRT Apartments Corp.,Real Estate,REIT - Residential,United States,18822320.0,yfinance
+BRTM,B&R Technology Merger Corp.,Financial Services,Shell Companies,United States,36740000.0,yfinance
 BRTX,"BioRestorative Therapies, Inc.",Healthcare,Biotechnology,United States,25478170.0,yfinance
 BRUN,"Boost Run, Inc.",Technology,Software - Infrastructure,United States,31895656.0,yfinance
 BRVE,"Braveheart Bio, Inc.",Healthcare,Biotechnology,United States,90038969.0,yfinance
@@ -1571,6 +1574,7 @@ ELMT,The Elmet Group Co.,Industrials,Aerospace & Defense,United States,29979863.
 ELOG,Eastern International Ltd.,Industrials,Integrated Freight & Logistics,China,12832000.0,yfinance
 ELOX,"Eloxx Pharmaceuticals, Inc.",Healthcare,Biotechnology,United States,3436314.0,yfinance
 ELPW,Elong Power Holding Limited,Industrials,Electrical Equipment & Parts,China,3030757.0,yfinance
+ELRY,"Elroy Air, Inc.",Industrials,Aerospace & Defense,United States,105460742.0,yfinance
 ELS,"Equity LifeStyle Properties, Inc.",Real Estate,REIT - Residential,United States,194064619.0,yfinance
 ELSE,"Electro-Sensors, Inc.",Technology,Scientific & Technical Instruments,United States,3532423.0,yfinance
 ELTK,Eltek Ltd.,Technology,Electronic Components,Israel,6720827.0,yfinance
@@ -1686,6 +1690,7 @@ EVMN,"Evommune, Inc.",Healthcare,Biotechnology,United States,36018372.0,yfinance
 EVN,Eaton Vance Municipal Income Trust,Financial Services,Asset Management,United States,39906847.0,yfinance
 EVR,Evercore Inc.,Financial Services,Capital Markets,United States,,yfinance
 EVRG,"Evergy, Inc.",Utilities,Utilities - Regulated Electric,United States,230513025.0,yfinance
+EVRL,"Everli Global Holdings, Inc.",Consumer Cyclical,Internet Retail,Italy,28286836.0,yfinance
 EVTC,"EVERTEC, Inc.",Technology,Software - Infrastructure,United States,61620344.0,yfinance
 EVTL,Vertical Aerospace Ltd.,Industrials,Aerospace & Defense,United Kingdom,127328004.0,yfinance
 EW,Edwards Lifesciences Corporation,Healthcare,Medical Devices,United States,575800000.0,yfinance
@@ -1753,6 +1758,7 @@ FDBC,"Fidelity D & D Bancorp, Inc.",Financial Services,Banks - Regional,United S
 FDMT,"4D Molecular Therapeutics, Inc.",Healthcare,Biotechnology,United States,52276254.0,yfinance
 FDS,FactSet Research Systems Inc.,Financial Services,Financial Data & Stock Exchanges,United States,35565543.0,yfinance
 FDSB,"Fifth District Bancorp, Inc.",Financial Services,Banks - Regional,United States,5264856.0,yfinance
+FDVS,Foodverse Holding Limited,,,Malaysia,,yfinance
 FDX,FedEx Corporation,Industrials,Integrated Freight & Logistics,United States,236581188.0,yfinance
 FDXF,"FedEx Freight Holding Company, Inc.",Industrials,Integrated Freight & Logistics,United States,149518133.0,yfinance
 FE,FirstEnergy Corp.,Utilities,Utilities - Regulated Electric,United States,578639932.0,yfinance
@@ -3276,6 +3282,7 @@ NKTR,Nektar Therapeutics,Healthcare,Biotechnology,United States,33786032.0,yfina
 NKTX,"Nkarta, Inc.",Healthcare,Biotechnology,United States,71545358.0,yfinance
 NL,"NLI Holdings, Inc.",Industrials,Security & Protection Services,United States,,yfinance
 NLOP,Net Lease Office Properties,Real Estate,REIT - Office,United States,14814075.0,yfinance
+NLST,"Netlist, Inc.",Technology,Electronics & Computer Distribution,United States,388041589.0,yfinance
 NLY,"Annaly Capital Management, Inc.",Real Estate,REIT - Mortgage,United States,753714442.0,yfinance
 NMAD,"NOMAD Power Solutions, Inc.",Industrials,Electrical Equipment & Parts,United States,18284380.0,yfinance
 NMAX,"Newsmax, Inc.",Communication Services,Broadcasting,United States,89921348.0,yfinance
@@ -3422,6 +3429,7 @@ OBDC,Blue Owl Capital Corporation,Financial Services,Asset Management,United Sta
 OBE,Obsidian Energy Ltd.,Energy,Oil & Gas E&P,Canada,66776768.0,yfinance
 OBIO,"Orchestra BioMed Holdings, Inc.",Healthcare,Biotechnology,United States,59880715.0,yfinance
 OBK,"Origin Bancorp, Inc.",Financial Services,Banks - Regional,United States,30849678.0,yfinance
+OBMT,"Opportunity Bancorp, Inc.",Financial Services,Banks - Regional,United States,7965431.0,yfinance
 OBT,"Orange County Bancorp, Inc.",Financial Services,Banks - Regional,United States,13407904.0,yfinance
 OBX,"Obsidian Therapeutics, Inc.",Healthcare,Biotechnology,United States,61772876.0,yfinance
 OC,Owens Corning,Industrials,Building Products & Equipment,United States,80528319.0,yfinance
@@ -3506,6 +3514,7 @@ OPI,Office Properties Income Trust,Real Estate,REIT - Office,United States,21953
 OPK,"OPKO Health, Inc.",Healthcare,Diagnostics & Research,United States,746328225.0,yfinance
 OPLN,"OPENLANE, Inc.",Consumer Cyclical,Auto & Truck Dealerships,United States,105946106.0,yfinance
 OPNW,"OpenWorld, Inc.",Technology,Information Technology Services,Cayman Islands,13407360.0,yfinance
+OPRA,Opera Limited,Communication Services,Internet Content & Information,Norway,86950584.0,yfinance
 OPRT,Oportun Financial Corporation,Financial Services,Credit Services,United States,45950033.0,yfinance
 OPRX,OptimizeRx Corporation,Healthcare,Health Information Services,United States,18765075.0,yfinance
 OPTH,Optimi Health Corp.,Healthcare,Drug Manufacturers - Specialty & Generic,Canada,5725867.0,yfinance
@@ -3753,6 +3762,7 @@ PONO,"Pono Capital Four, Inc.",Financial Services,Shell Companies,Cayman Islands
 POOL,Pool Corporation,Industrials,Industrial Distribution,United States,36340747.0,yfinance
 POR,Portland General Electric Company,Utilities,Utilities - Regulated Electric,United States,117607740.0,yfinance
 POST,"Post Holdings, Inc.",Consumer Defensive,Packaged Foods,United States,45322586.0,yfinance
+POWB,PowerBank Corporation,Industrials,Engineering & Construction,Canada,3093921.0,yfinance
 POWI,"Power Integrations, Inc.",Technology,Semiconductors,United States,55719984.0,yfinance
 POWL,"Powell Industries, Inc.",Industrials,Electrical Equipment & Parts,United States,36431649.0,yfinance
 POWW,Outdoor Holding Company,Industrials,Aerospace & Defense,United States,116163494.0,yfinance
@@ -4021,6 +4031,7 @@ RMR,The RMR Group Inc.,Real Estate,Real Estate Services,United States,16093381.0
 RMSG,Real Messenger Corporation,Technology,Software - Application,United States,7915277.0,yfinance
 RMT,"Royce Micro-Cap Trust, Inc.",Financial Services,Asset Management,United States,53478521.0,yfinance
 RMTI,"Rockwell Medical, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,3947029.0,yfinance
+RMTX,"Remix Therapeutics, Inc.",Healthcare,Biotechnology,United States,3092543.0,yfinance
 RNA,"Atrium Therapeutics, Inc.",Healthcare,Biotechnology,United States,17105643.0,yfinance
 RNAC,"Cartesian Therapeutics, Inc.",Healthcare,Biotechnology,United States,29381514.0,yfinance
 RNAZ,"TransCode Therapeutics, Inc.",Healthcare,Biotechnology,United States,1058481.0,yfinance
@@ -4470,6 +4481,7 @@ SUJA,"Suja Life, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,United State
 SUNB,"Sunbelt Rentals Holdings, Inc.",Industrials,Rental & Leasing Services,United States,409947556.0,yfinance
 SUNE,SUNation Energy Inc.,Technology,Solar,United States,4123171.0,yfinance
 SUNS,"Sunrise Realty Trust, Inc.",Real Estate,REIT - Mortgage,United States,13518205.0,yfinance
+SUPA,"Superplanet, Inc.",Communication Services,Internet Content & Information,United States,48646722.0,yfinance
 SUPN,"Supernus Pharmaceuticals, Inc.",Healthcare,Drug Manufacturers - Specialty & Generic,United States,58039721.0,yfinance
 SUPX,SuperX AI Technology Limited,Technology,Software - Infrastructure,Singapore,43244701.0,yfinance
 SURG,"SurgePays, Inc.",Communication Services,Telecom Services,United States,25121895.0,yfinance
@@ -4488,6 +4500,7 @@ SWIM,"Latham Group, Inc.",Industrials,Building Products & Equipment,United State
 SWK,"Stanley Black & Decker, Inc.",Industrials,Tools & Accessories,United States,151016641.0,yfinance
 SWKS,"Skyworks Solutions, Inc.",Technology,Semiconductors,United States,150472782.0,yfinance
 SWMR,"Swarmer, Inc",Technology,Software - Infrastructure,United States,10857513.0,yfinance
+SWRD,Stewards Inc.,Financial Services,Credit Services,United States,219873326.0,yfinance
 SWVL,Swvl Holdings Corp.,Industrials,Railroads,United Arab Emirates,9964344.0,yfinance
 SWX,"Southwest Gas Holdings, Inc.",Utilities,Utilities - Regulated Gas,United States,72374873.0,yfinance
 SXC,"SunCoke Energy, Inc.",Basic Materials,Coking Coal,United States,84874850.0,yfinance
@@ -4879,6 +4892,7 @@ VERA,"Vera Therapeutics, Inc.",Healthcare,Biotechnology,United States,71782904.0
 VERI,"Veritone, Inc.",Technology,Software - Infrastructure,United States,92954401.0,yfinance
 VERU,Veru Inc.,Healthcare,Biotechnology,United States,16050320.0,yfinance
 VERX,"Vertex, Inc.",Technology,Software - Application,United States,79661290.0,yfinance
+VESI,"Vesicor Therapeutics Holdings, Inc.",Healthcare,Biotechnology,United States,11338046.0,yfinance
 VET,Vermilion Energy Inc.,Energy,Oil & Gas E&P,Canada,152800000.0,yfinance
 VFC,V.F. Corporation,Consumer Cyclical,Apparel Manufacturing,United States,393134570.0,yfinance
 VFF,"Village Farms International, Inc.",Consumer Defensive,Farm Products,United States,121811130.0,yfinance
@@ -5158,6 +5172,7 @@ XRX,Xerox Holdings Corporation,Industrials,Business Equipment & Supplies,United 
 XSLL,Xsolla SPAC 1,Financial Services,Shell Companies,United States,20873579.0,yfinance
 XTER,Xterax Corporation II,Financial Services,Shell Companies,United States,20650000.0,yfinance
 XTIA,"XTI Aerospace, Inc.",Industrials,Aerospace & Defense,United States,38477789.0,yfinance
+XTND,"Xtend AI Robotics, Inc.",Technology,Computer Hardware,United States,262289994.0,yfinance
 XTNT,"Xtant Medical Holdings, Inc.",Healthcare,Medical Devices,United States,140262960.0,yfinance
 XWEL,"XWELL, Inc.",Healthcare,Diagnostics & Research,United States,8444266.0,yfinance
 XXI,"Twenty One Capital, Inc.",Consumer Defensive,Education & Training Services,United States,346807836.0,yfinance
